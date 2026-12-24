@@ -1,0 +1,6 @@
+(library
+ (name caravan_io)
+ (public_name caravan-io)
+ (foreign_stubs
+  (language c)
+  (names io_stubs)))

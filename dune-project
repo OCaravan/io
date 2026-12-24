@@ -1,0 +1,16 @@
+(lang dune 3.18)
+(name caravan-io)
+(version 0.1)
+(generate_opam_files true)
+(license MIT)
+(authors "Benjamin Somers <benjamin.somers@resel.fr>")
+(maintainers "Benjamin Somers <benjamin.somers@resel.fr>")
+(homepage "https://github.com/OCaravan/io")
+(source (github "OCaravan/io"))
+(bug_reports "https://github.com/OCaravan/io/issues")
+
+(package
+ (name caravan-io)
+ (synopsis "Low-level I/O for MirageOS")
+ (description "This package implements low-level I/O primitives for MirageOS")
+ (maintenance_intent "(latest)"))
